@@ -14,7 +14,6 @@ type infoResponse struct {
 type healthResponse struct {
 	Status string `json:"status"`
 }
-ENV EMAIL=test@example.com
 
 func main() {
 	email := os.Getenv("EMAIL")
