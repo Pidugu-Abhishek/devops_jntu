@@ -14,11 +14,12 @@ type infoResponse struct {
 type healthResponse struct {
 	Status string `json:"status"`
 }
+ENV EMAIL=test@example.com
 
 func main() {
 	email := os.Getenv("EMAIL")
 	if email == "" {
-		email = "test@gmail.com"
+		email = "piduguabhishek@gmail.com"
 	}
 
 	mux := http.NewServeMux()
